@@ -1,7 +1,7 @@
-## Interface: 120100, 120007, 120005, 120105, 120107
+## Interface: 120100, 120007, 120005, 120105, 120107, 120200
 ## Title:|cffd6266cKeystoneInserter|r
 ## Author: BloodDragon2580
-## Version: 13.6
+## Version: 13.7
 ## Notes: Your key stone will be inserted automatically
 ## Notes-ruRU: Автоматически вставляет Ваш ключ в Чашу силы
 ## SavedVariables: KeystoneInserterDB
